@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://bioteau.github.io/compass-concept/sitemap.xml
